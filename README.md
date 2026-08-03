@@ -1,12 +1,16 @@
 # Releases and updates
 
-(busy in progress now)
+Speedtest 1.4.8 Releases next week
 
 ## Speedtest+ 1.4.8
 
 This is the fixed beta update that ranges fix
 - fixes number bugs if the upload and download is completed the test
-- adds 5 new colors, diamond, and more 
+- adds 5 new colors, diamond, aqua, lime, black, white.
+- raises the custom-speed limit 73,786,976,294,838 Mbps to 9,223,372,036,854,775,807 Mbps
+- adds the 5000, 10000, 100000 Mbps from maximum tab
+- adds petabits if enabled in data tab
+- enabled video quality controls
 
 ## Speedtest+ 1.4.7
 
